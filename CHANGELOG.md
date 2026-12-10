@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased
+## [v1.5.0](https://github.com/Reup-Education/terraform-provider-redshift/tree/v1.5.0) (2026-12-10)
+
+[Full Changelog](https://github.com/Reup-Education/terraform-provider-redshift/compare/v1.4.1...v1.5.0)
 
 **New features (ReUp fork):**
 
